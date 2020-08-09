@@ -52,11 +52,17 @@ Also, can populate the segmented control adding **SegmentedItems** as below.
 
 ### Customization
 
+Of course, we can customize text inside the segmented control can be customized by its font size, color, and its font family.
+
+In addition, we can enable or disable the segmented control shadow using the **HasShadow** property.
+
 ```
 <controls:SegmentedControl
 	HasShadow="True">
 </controls:SegmentedControl>
 ```
+
+Can customize the corner radius using the **CornerRadius** property.
 
 ```
 <controls:SegmentedControl
