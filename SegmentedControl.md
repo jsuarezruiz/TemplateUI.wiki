@@ -9,6 +9,8 @@ Provides a simple way to choose and option from a linear set of two or more segm
 * Supports customizing text and other UI elements in an easy way.
 * ControlTemplate support.
 
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/templateui-segmentedcontrol.png" Width="400" />
+
 ### Populate 
 
 Can populate the segmented control with strings as a data source using the **ItemsSource** property.
@@ -62,6 +64,8 @@ In addition, we can enable or disable the segmented control shadow using the **H
 </controls:SegmentedControl>
 ```
 
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/segmentedcontrol-shadow.png" Width="400" />
+
 Can customize the corner radius using the **CornerRadius** property.
 
 ```
@@ -69,6 +73,8 @@ Can customize the corner radius using the **CornerRadius** property.
 	CornerRadius="12">
 </controls:SegmentedControl> 
 ```
+
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/segmentedcontrol-corner.png" Width="400" />
 
 We can customize the customization properties for the selected element with properties such as:
 * BackgroundColorSelected
@@ -86,6 +92,9 @@ We can customize the customization properties for the selected element with prop
 	FontAttributesSelected="Bold">
 </controls:SegmentedControl>
 ```
+
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/segmentedcontrol-selected.png" Width="400" />
+
 ### SelectedIndex
 
 When users navigate from one item to another, selection is changed and the **SelectedIndex** value is updated. The segmented control provides the **SelectionIndexChanged** event.
