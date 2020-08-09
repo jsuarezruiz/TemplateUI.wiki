@@ -51,3 +51,23 @@ The border color of the badge view can be customized using the **BorderColor** p
         Text="Border Customization"/>
 </controls:BadgeView>
 ```
+
+### Customize the badge position
+
+The default **BadgePosition** is TopRight but you can change the position to any corner.
+
+* TopLeft
+* TopRight
+* BottomLeft
+* BottomRight
+
+### Animations
+
+When increasing or decreasing the Text number, an animation will automatically be applied.
+
+You can customize the animation applied creating a new class and inherit from `IBadgeAnimation`.
+
+```
+Task OnAppearing(View badgeView);
+Task OnDisappering(View badgeView);
+```
