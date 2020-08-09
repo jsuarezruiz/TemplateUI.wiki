@@ -7,6 +7,8 @@ DataVisualization provide a nice way to visualize data that focuses on productiv
 * Easy to customize.
 * ControlTemplate support.
 
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/templateui-datavisualization.gif" Width="300" />
+
 ### Populate data
 
 The chart controls can be configured with data using the **DataSource** property.
@@ -18,8 +20,14 @@ The chart controls can be configured with data using the **DataSource** property
 
 ### Setting the Title
 
+You can define and customize the Chart title using **Title** property.
+
 ### Axis
 
+Charts typically have two axes that are used to measure and categorize data: a vertical (Y) axis, and a horizontal (X) axis.
+
 ### GridLines
+
+The grid lines are used to improve the readability of the chart. 
 
 ### Appareance
