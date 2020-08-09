@@ -24,6 +24,8 @@ Create an instance for the badge view control, set the **Text** property and the
 </controls:BadgeView>
 ```
 
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/basic-badgeview.png" Width="100" />
+
 ### Customization
 
 The font can be customized using the **FontSize**, **FontAttributes**, and **FontFamily** properties.
@@ -39,6 +41,8 @@ The font can be customized using the **FontSize**, **FontAttributes**, and **Fon
         Text="Font Customization"/>
 </controls:BadgeView>
 ```
+
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/badgeview-font.png" Width="150" />
 
 The border color of the badge view can be customized using the **BorderColor** property.
 
