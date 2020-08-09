@@ -8,3 +8,11 @@ Provides a simple way to choose and option from a linear set of two or more segm
 * Different options to populate the control.
 * Supports customizing text and other UI elements in an easy way.
 * ControlTemplate support.
+
+### Populate 
+
+### Customization
+
+### SelectedItem
+
+### Events
