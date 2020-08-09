@@ -50,6 +50,26 @@ Provides a simple way to choose and option from a linear set of two or more segm
 
 ### Customization
 
+```
+<controls:SegmentedControl
+	HasShadow="True">
+</controls:SegmentedControl>
+```
+
+```
+<controls:SegmentedControl
+	CornerRadius="12">
+</controls:SegmentedControl> 
+```
+
+```
+<controls:SegmentedControl
+	BackgroundColorSelected="Green"
+	TextColorSelected="White"
+	FontSizeSelected="12"
+	FontAttributesSelected="Bold">
+</controls:SegmentedControl>
+```
 ### SelectedItem
 
 ### Events
