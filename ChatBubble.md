@@ -53,7 +53,7 @@ The font can be customized using the **FontSize**, **FontAttributes**, and **Fon
 
 ### Use custom content
 
-_Do you need different texts, or other types of content such as images or videos?_. You can add any content using the Cont****ent property.
+_Do you need different texts, or other types of content such as images or videos?_. You can add any content using the **Content** property.
 
 ```
 <controls:ChatBubble
