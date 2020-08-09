@@ -9,3 +9,16 @@
 * Customize the badge background, border or font size.
 * Use animations for the badge text.
 * ControlTemplate support.
+
+### Using the control
+
+Create an instance for the badge view control, set the **Text** property and the **Content** property.
+```
+<controls:BadgeView
+    BackgroundColor="Red"
+    TextColor="White"
+    Text="1">
+    <Label
+        Text="BadgeView"/>
+</controls:BadgeView>
+```
