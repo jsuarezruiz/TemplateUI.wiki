@@ -42,6 +42,8 @@ The control provides options to customize the colors and size.
 
 The background color is used for setting color to the background of `AvatarView` using the **BackgroundColor** property.
 
+`<controls:AvatarView AvatarName="Javier" AvatarSurName="Suarez" BackgroundColor="Red"/>`
+
 The border color is used for setting color to the border of `AvatarView` using the **BorderColor** property.
 
-You can customize the thickness using the **BorderWidth** property.
+`<controls:AvatarView AvatarName="Javier" AvatarSurName="Suarez" BorderColor="Black" BackgroundColor="Red"/>`
