@@ -1,5 +1,5 @@
-Home
+[Home](https://github.com/jsuarezruiz/TemplateUI/wiki)
 
 Controls
-* AvatarView
+* [AvatarView](https://github.com/jsuarezruiz/TemplateUI/wiki/AvatarView)
 * BadgeView
