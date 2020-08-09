@@ -2,4 +2,14 @@
 
 Controls
 * [AvatarView](https://github.com/jsuarezruiz/TemplateUI/wiki/AvatarView)
-* BadgeView
+* [BadgeView](https://github.com/jsuarezruiz/TemplateUI/wiki/BadgeView)
+* [CarouselView](https://github.com/jsuarezruiz/TemplateUI/wiki/CarouselView)
+* [ChatBubble](https://github.com/jsuarezruiz/TemplateUI/wiki/ChatBubble)
+* [CircleProgressBar](https://github.com/jsuarezruiz/TemplateUI/wiki/CircleProgressBar)
+* [DataVisualization](https://github.com/jsuarezruiz/TemplateUI/wiki/DataVisualization)
+* [GridSplitter](https://github.com/jsuarezruiz/TemplateUI/wiki/GridSplitter)
+* [Marquee](https://github.com/jsuarezruiz/TemplateUI/wiki/Marquee)
+* [SegmentedControl](https://github.com/jsuarezruiz/TemplateUI/wiki/SegmentedControl)
+* [Shield](https://github.com/jsuarezruiz/TemplateUI/wiki/Shield)
+* [Tag](https://github.com/jsuarezruiz/TemplateUI/wiki/Tag)
+* [TreeView](https://github.com/jsuarezruiz/TemplateUI/wiki/TreeView)
