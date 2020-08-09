@@ -70,6 +70,14 @@ Can customize the corner radius using the **CornerRadius** property.
 </controls:SegmentedControl> 
 ```
 
+We can customize the customization properties for the selected element with properties such as:
+* BackgroundColorSelected
+* TextColorSelected
+* FontSizeSelected
+* FontAttributesSelected
+* FontFamilySelected
+* Etc
+
 ```
 <controls:SegmentedControl
 	BackgroundColorSelected="Green"
