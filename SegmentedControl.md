@@ -95,6 +95,18 @@ We can customize the customization properties for the selected element with prop
 
 <img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/segmentedcontrol-selected.png" Width="400" />
 
+We can use icons with the **Icon** property:
+
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/segmentedcontrol-icon.png" Width="400" />
+
+And combine icon and text:
+
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/segmentedcontrol-texticon.png" Width="400" />
+
+As with the rest of the controls, using the **ControlTemplate** property we can define our own template achieving the desired appearance:
+
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/segmentedcontrol-controltemplate.png" Width="400" />
+
 ### SelectedIndex
 
 When users navigate from one item to another, selection is changed and the **SelectedIndex** value is updated. The segmented control provides the **SelectionIndexChanged** event.
