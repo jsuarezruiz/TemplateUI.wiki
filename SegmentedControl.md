@@ -11,6 +11,8 @@ Provides a simple way to choose and option from a linear set of two or more segm
 
 ### Populate 
 
+Can populate the segmented control with strings as a data source using the **ItemsSource** property.
+
 ```
 <controls:SegmentedControl
 	BackgroundColor="Black"
@@ -27,7 +29,7 @@ Provides a simple way to choose and option from a linear set of two or more segm
 	</controls:SegmentedControl.ItemsSource>
 </controls:SegmentedControl>
 ```
-
+Also, can populate the segmented control adding **SegmentedItems** as below.
 ```
 <controls:SegmentedControl
 	HeightRequest="50"
@@ -70,6 +72,5 @@ Provides a simple way to choose and option from a linear set of two or more segm
 	FontAttributesSelected="Bold">
 </controls:SegmentedControl>
 ```
-### SelectedItem
+### SelectedIndex
 
-### Events
