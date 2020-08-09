@@ -19,6 +19,8 @@ Create a new ChatBubble and set the **Text** and **BackgroundColor**:
     Text="Lorem ipsum dolor sit amet"/>
 ```
 
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/basic-chatbubble.png" Width="200" />
+
 ### Different Bubble Types
 
 The **BubbleType** property helps differentiate between the sender and receiver of the messages.
@@ -37,6 +39,8 @@ The **BubbleType** property helps differentiate between the sender and receiver 
     Text="Lorem ipsum dolor"/>
 ```
 
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/chatbubble-type.png" Width="300" />
+
 ### Customize the message
 
 The font can be customized using the **FontSize**, **FontAttributes**, and **FontFamily** properties.
@@ -50,6 +54,8 @@ The font can be customized using the **FontSize**, **FontAttributes**, and **Fon
     FontAttributes="Bold"
     Text="Custom font properties"/>
 ```
+
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/chatbubble-font.png" Width="200" />
 
 ### Use custom content
 
@@ -68,3 +74,5 @@ _Do you need different texts, or other types of content such as images or videos
     </controls:ChatBubble.Content>
 </controls:ChatBubble>
 ```
+
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/chatbubble-content.png" Width="250" />
