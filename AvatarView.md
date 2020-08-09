@@ -35,3 +35,13 @@ In both cases a predefined size can be used using the **AvatarSize** property:
 * Medium
 * Large
 * ExtraLarge
+
+### Customization
+
+The control provides options to customize the colors and size.
+
+The background color is used for setting color to the background of `AvatarView` using the **BackgroundColor** property.
+
+The border color is used for setting color to the border of `AvatarView` using the **BorderColor** property.
+
+You can customize the thickness using the **BorderWidth** property.
