@@ -13,6 +13,7 @@
 ### Using the control
 
 Create an instance for the badge view control, set the **Text** property and the **Content** property.
+
 ```
 <controls:BadgeView
     BackgroundColor="Red"
