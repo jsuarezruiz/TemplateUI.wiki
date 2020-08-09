@@ -4,6 +4,8 @@ The Grid Layout makes it very easy to divide up the available space into individ
 
 The GridSplitter control redistributes space between rows or columns in a Grid, without changing the dimensions of the Grid. For example, when a GridSplitter resizes two columns, the ActualWidth property of one column is increased while at the same time the ActualWidth property of the other column is decreased by the same amount.
 
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/templateui-gridsplitter.gif" Width="250" />
+
 ### Features
 * Customize the resize direction.
 * ControlTemplate support.
