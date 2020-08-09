@@ -74,3 +74,4 @@ Also, can populate the segmented control adding **SegmentedItems** as below.
 ```
 ### SelectedIndex
 
+When users navigate from one item to another, selection is changed and the **SelectedIndex** value is updated. The segmented control provides the **SelectionIndexChanged** event.
