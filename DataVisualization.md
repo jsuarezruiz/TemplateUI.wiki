@@ -15,3 +15,11 @@ The chart controls can be configured with data using the **DataSource** property
 <datavisualization:AreaChart
      DataSource="{Binding Data}"/>
 ```
+
+### Setting the Title
+
+### Axis
+
+### GridLines
+
+### Appareance
