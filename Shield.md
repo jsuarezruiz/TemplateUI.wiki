@@ -21,3 +21,16 @@ Create an instance for the shield control, set the **Subject** and **Status** pr
     Color="DodgerBlue"
     TextColor="White"/>
 ```
+
+### Touch it!
+
+An action can be performed by tapping the Shield using the **Tapped** event, and/or the **Command** and **CommandParameter** properties.
+
+```
+<controls:Shield
+    Subject="C#"
+    Status=">=4.5"
+    Color="DodgerBlue"
+    TextColor="White"
+    Tapped="OnShieldTapped"/>
+```
