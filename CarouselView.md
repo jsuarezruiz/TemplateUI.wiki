@@ -8,3 +8,5 @@ The **CarouselView** is a view for presenting data in a scrollable layout, where
 * Lazy loading support.
 * Loop support.
 * ControlTemplate support.
+
+<img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/templateui-carouselview.gif" Width="300" />
