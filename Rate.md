@@ -27,6 +27,17 @@ The **ItemSize** property sets the size of the rate items.
     Text="Set ItemSize"/>
 ```
 
+The **ItemCount** property sets the number of items to be displayed.
+
+```
+<controls:Rate
+    ItemCount="4"
+    ItemSize="30"
+    Value="3"
+    ShowText="True"
+    Text="Set Number of Items"/>
+```
+
 Can set the fill color for the selected and unselected items.
 
 ```
