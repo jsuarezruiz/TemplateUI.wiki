@@ -35,3 +35,7 @@ To use the control, we need to set the **SourceView** and **TargetView** propert
 The comparison of the views can be vertical or horizontal using the **Orientation** property.
 
 `<controls:ComparerView Orientation="Vertical" />`
+
+### Customization
+
+We can set the background color of the control, but also the color used in the Thumb using the **Color** property.
