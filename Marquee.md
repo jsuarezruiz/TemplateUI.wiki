@@ -23,8 +23,13 @@ To start using the control, just add the content you want scrolls continuously a
 
 ### Manage the direction
 
+We can customize the scroll direction using the **Direction** property:
+* LeftToRight
+* RightToLeft
+
 ### Customize
 
+We have from basic customization options like the background color using the **BackgroundColor** property.
 ```
 <controls:Marquee
     BackgroundColor="Red"
@@ -34,6 +39,8 @@ To start using the control, just add the content you want scrolls continuously a
 </controls:Marquee>
 ```
 
+To other options like the border color, using the **BorderColor** property.
+
 ```
 <controls:Marquee
     BorderColor="Green"
@@ -42,6 +49,8 @@ To start using the control, just add the content you want scrolls continuously a
         Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."/>
 </controls:Marquee>
 ```
+
+Or the **CornerRadius** property:
 
 ```
 <controls:Marquee
