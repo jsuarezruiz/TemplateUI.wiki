@@ -11,6 +11,11 @@ Shows a control that indicates the progress percentage of an on-going operation 
 
 ### Using the control
 
+The CircleProgressBar defines three properties of type double:
+* **Minimum** is the minimum of the range, with a default value of 0.
+* **Maximum** is the maximum of the range, with a default value of 1.
+* **Value** is the CircleProgressBar's value, which can range between Minimum and Maximum and has a default value of 0.
+
 ```
 <controls:CircleProgressBar
     Minimum="0"
@@ -19,6 +24,8 @@ Shows a control that indicates the progress percentage of an on-going operation 
 ```
 
 ### Customize
+
+We can customize colors using the BackgroundColor, **ProgressColor** or TextColor properties.
 
 ```
 <controls:CircleProgressBar
