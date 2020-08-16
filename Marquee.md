@@ -20,3 +20,38 @@ To start using the control, just add the content you want scrolls continuously a
         Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."/>
 </controls:Marquee>
 ```
+
+### Manage the direction
+
+### Customize
+
+```
+<controls:Marquee
+    BackgroundColor="Red"
+    Direction="RightToLeft">
+    <Label
+        Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."/>
+</controls:Marquee>
+```
+
+```
+<controls:Marquee
+    BorderColor="Green"
+    Direction="RightToLeft">
+    <Label
+        Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."/>
+</controls:Marquee>
+```
+
+```
+<controls:Marquee
+    BackgroundColor="GreenYellow"
+    BorderColor="DarkGreen"
+    CornerRadius="12"
+    Direction="RightToLeft">
+    <Label
+        Padding="6"
+        TextColor="DarkGreen"
+        Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."/>
+</controls:Marquee>
+```
