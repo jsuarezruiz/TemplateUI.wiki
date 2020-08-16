@@ -6,6 +6,7 @@ Controls
 * [CarouselView](https://github.com/jsuarezruiz/TemplateUI/wiki/CarouselView)
 * [ChatBubble](https://github.com/jsuarezruiz/TemplateUI/wiki/ChatBubble)
 * [CircleProgressBar](https://github.com/jsuarezruiz/TemplateUI/wiki/CircleProgressBar)
+* [ComparerView](https://github.com/jsuarezruiz/TemplateUI/wiki/ComparerView)
 * [DataVisualization](https://github.com/jsuarezruiz/TemplateUI/wiki/DataVisualization)
 * [GridSplitter](https://github.com/jsuarezruiz/TemplateUI/wiki/GridSplitter)
 * [Marquee](https://github.com/jsuarezruiz/TemplateUI/wiki/Marquee)
