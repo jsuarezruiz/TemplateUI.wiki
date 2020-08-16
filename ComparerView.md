@@ -10,3 +10,28 @@ Features
 * ControlTemplate support.
 
 <img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/templateui-comparerview.gif" Width="300" />
+
+### Using the control
+
+To use the control, we need to set the **SourceView** and **TargetView** properties.
+
+```
+<controls:ComparerView>
+    <controls:ComparerView.SourceView>
+        <Image
+            Aspect="AspectFill"
+            Source="before.jpg"/>
+    </controls:ComparerView.SourceView>
+    <controls:ComparerView.TargetView>
+        <Image
+            Aspect="AspectFill"
+            Source="after.jpg"/>
+    </controls:ComparerView.TargetView>
+</controls:ComparerView>
+```
+
+### Orientation
+
+The comparison of the views can be vertical or horizontal using the **Orientation** property.
+
+`<controls:ComparerView Orientation="Vertical" />`
