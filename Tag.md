@@ -12,3 +12,16 @@ Is a tagging control.
 * ControlTemplate support.
 
 <img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/templateui-tag.png" Width="300" />
+
+### Using the control
+
+To start using the control, simply set the content using the **Text** property.
+
+```
+<controls:Tag 
+    Text="Lorem ipsum"
+    TextColor="White"
+    BackgroundColor="CadetBlue"
+    BorderColor="DarkBlue"
+    ShowCloseButton="False"/>
+```
