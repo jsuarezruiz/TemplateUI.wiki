@@ -10,6 +10,7 @@ Controls
 * [DataVisualization](https://github.com/jsuarezruiz/TemplateUI/wiki/DataVisualization)
 * [GridSplitter](https://github.com/jsuarezruiz/TemplateUI/wiki/GridSplitter)
 * [Marquee](https://github.com/jsuarezruiz/TemplateUI/wiki/Marquee)
+* [ProgressBar](https://github.com/jsuarezruiz/TemplateUI/wiki/ProgressBar)
 * [Rate](https://github.com/jsuarezruiz/TemplateUI/wiki/Rate)
 * [SegmentedControl](https://github.com/jsuarezruiz/TemplateUI/wiki/SegmentedControl)
 * [Shield](https://github.com/jsuarezruiz/TemplateUI/wiki/Shield)
