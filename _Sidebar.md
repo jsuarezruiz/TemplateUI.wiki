@@ -13,5 +13,7 @@ Controls
 * [Rate](https://github.com/jsuarezruiz/TemplateUI/wiki/Rate)
 * [SegmentedControl](https://github.com/jsuarezruiz/TemplateUI/wiki/SegmentedControl)
 * [Shield](https://github.com/jsuarezruiz/TemplateUI/wiki/Shield)
+* [Slider](https://github.com/jsuarezruiz/TemplateUI/wiki/Slider)
 * [Tag](https://github.com/jsuarezruiz/TemplateUI/wiki/Tag)
+* [ToggleSwitch](https://github.com/jsuarezruiz/TemplateUI/wiki/ToggleSwitch)
 * [TreeView](https://github.com/jsuarezruiz/TemplateUI/wiki/TreeView)
