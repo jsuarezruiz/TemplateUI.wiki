@@ -21,3 +21,50 @@ The Slider defines three properties of type double:
     Maximum="10"
     Value="5" />
 ```
+
+### Customization
+
+Customize the background colors.
+
+```
+<controls:Slider
+    Value="3"
+    BackgroundColor="LightCoral"/>
+```
+
+Customize the track colors.
+
+```
+<controls:Slider
+    Minimum="0"
+    MinimumTrackColor="Red"
+    Maximum="10"
+    MaximumTrackColor="Blue"
+    Value="7"/>
+```
+
+Customize the thumb colors.
+
+```
+<controls:Slider
+    ThumbColor="Orange"
+    ThumbBorderColor="Red"
+    Minimum="0"
+    MinimumTrackColor="LightCoral"
+    Maximum="10"
+    MaximumTrackColor="DarkOrange"
+    Value="4"/>
+```
+
+Customize the track size.
+
+```
+<controls:Slider
+    TrackSize="4"
+    ThumbColor="Green"
+    Minimum="0"
+    MinimumTrackColor="LightGreen"
+    Maximum="10"
+    MaximumTrackColor="DarkGreen"
+    Value="2"/>
+```
