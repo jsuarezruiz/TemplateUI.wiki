@@ -14,3 +14,15 @@ A View control that provides a toggled value.
 **IsToggled** is a boolean value that indicates whether the ToggleSwitch is on.
 
 `<controls:ToggleSwitch IsToggled="True" />`
+
+### Appearance
+
+ToggleSwitch also defines properties to customize the appearance like **OffColor**, **OnColor** and **ThumbColor** properties.
+
+```
+<controls:ToggleSwitch
+    OffColor="OrangeRed"
+    OnColor="Orange"
+    BorderColor="Orange"
+    BorderWidth="4"/>
+```
