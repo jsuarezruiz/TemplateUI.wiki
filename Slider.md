@@ -45,7 +45,7 @@ Or customize the track colors using:
     Value="7"/>
 ```
 
-Customize the thumb colors.
+Customize the thumb color using the **ThumbColor** property.
 
 ```
 <controls:Slider
@@ -58,7 +58,7 @@ Customize the thumb colors.
     Value="4"/>
 ```
 
-Customize the track size.
+Be able to manage the sizes is also very important. We can Customize the track size using the **TrackSize** property.
 
 ```
 <controls:Slider
