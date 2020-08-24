@@ -24,7 +24,7 @@ The Slider defines three properties of type double:
 
 ### Customization
 
-Customize the background colors.
+We cam customize the background color using the **BackgroundColor** property.
 
 ```
 <controls:Slider
@@ -32,7 +32,9 @@ Customize the background colors.
     BackgroundColor="LightCoral"/>
 ```
 
-Customize the track colors.
+Or customize the track colors using:
+* **MinimumTrackColor** is the bar color on the left side of the thumb.
+* **MaximumTrackColor** is the bar color on the right side of the thumb.
 
 ```
 <controls:Slider
