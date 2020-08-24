@@ -8,3 +8,9 @@ A View control that provides a toggled value.
 * ControlTemplate support.
 
 <img src="https://github.com/jsuarezruiz/TemplateUI/blob/master/images/templateui-toggleswitch.png" Width="120" />
+
+### Using the Control
+
+**IsToggled** is a boolean value that indicates whether the ToggleSwitch is on.
+
+`<controls:ToggleSwitch IsToggled="True" />`
